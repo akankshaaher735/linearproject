@@ -29,7 +29,7 @@ A Machine Learning web application that predicts estimated house prices based on
 🌐 Live Demo
 
 Try the Application:
-[https://knnalgorithms-deploy-d289.onrender.com](https://linearprojectlast.onrender.com/)
+(https://linearprojectlast.onrender.com/)
 
 ## 📂 Project Files
 - `app.py` – Web application
