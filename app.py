@@ -346,12 +346,12 @@ FIELDS.forEach(f=>{
     out.textContent = f.fmt(input.value);
     input.style.setProperty("--pct", ((input.value - f.min) / (f.max - f.min) * 100) + "%");
   };
-  input.addEventListener("input", () => { paint(); live(); });
+  input.addEventListener("input", paint);      // sliders only update their own value; prediction runs on button click
   paint();
 });
 
 /* Predict */
-let shown = 0, timer = null, ctrl = null;
+let shown = 0, ctrl = null;
 function payload(){ const o = {}; FIELDS.forEach(f => o[f.k] = $(f.k).value); return o; }
 
 function countTo(target){
@@ -394,7 +394,6 @@ async function predict(){
     if (e.name !== "AbortError") $("err").textContent = e.message;
   }
 }
-function live(){ clearTimeout(timer); timer = setTimeout(predict, 220); }
 
 $("form").addEventListener("submit", async e => {
   e.preventDefault();
@@ -402,7 +401,6 @@ $("form").addEventListener("submit", async e => {
   await predict();
   b.disabled = false; b.textContent = "Predict Price ✨";
 });
-predict();
 
 /* Subtle particles */
 (function(){
