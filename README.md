@@ -1,4 +1,4 @@
-# 🏡 Aurora Estate — House Price Prediction
+# Aurora Estate — House price estimation using Linear Regression.
 
 A Machine Learning web application that predicts estimated house prices based on property details using a **Linear Regression** model.
 
