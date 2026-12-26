@@ -1,4 +1,4 @@
-# 🏡 House Price Prediction – Machine Learning
+# 🏡 Aurora Estate — House Price Prediction
 
 A Machine Learning web application that predicts estimated house prices based on property details using a **Linear Regression** model.
 
@@ -7,13 +7,14 @@ A Machine Learning web application that predicts estimated house prices based on
 - Takes 7 property-related inputs.
 - Interactive sliders for property details.
 - Displays estimated property value.
-- Shows the impact of individual property features.
+- Shows each feature's model-estimated price contribution relative to a reference home.
 
 ## 🛠️ Technologies Used
 - Python
 - Machine Learning
 - Linear Regression
 - Scikit-learn
+- Flask
 - HTML & CSS
 - Pickle
 
@@ -26,15 +27,19 @@ A Machine Learning web application that predicts estimated house prices based on
 - Garage Size
 - Neighborhood Quality
 
-🌐 Live Demo
-
-Try the Application:
-(https://linearprojectlast.onrender.com/)
+## 🌐 Live Demo
+[Try Aurora Estate](https://linearprojectlast.onrender.com/)
 
 ## 📂 Project Files
 - `app.py` – Web application
 - `linear.pkl` – Trained Machine Learning model
 - `requirements.txt` – Required libraries
+
+## Model and evaluation
+
+The backend loads a trained scikit-learn LinearRegression model and constructs inputs in the expected feature order. Each feature contribution is computed from its regression coefficient and difference from a reference home; these values describe the model, not causal effects.
+
+The training dataset source, train/test split and held-out performance metrics are not documented in this README. These should be recorded before relying on model performance. The result is an educational estimate, not an official property valuation.
 
 ## 👩‍💻 Author
 **Akanksha Aher**
