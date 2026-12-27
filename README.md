@@ -2,6 +2,10 @@
 
 A Machine Learning web application that predicts estimated house prices based on property details using a **Linear Regression** model.
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## ✨ Features
 - Predicts estimated house prices.
 - Takes 7 property-related inputs.
